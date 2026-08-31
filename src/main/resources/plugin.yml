@@ -1,0 +1,12 @@
+name: sp_core
+version: 1.2.0
+main: pt.soulproject.survival.core.SPCore
+api-version: '26.2'
+author: Soul Project
+description: Nucleo da SP Survival Framework.
+load: STARTUP
+commands:
+  spcore:
+    description: Estado da framework SP.
+permissions:
+  sp.core.admin: {default: op}
